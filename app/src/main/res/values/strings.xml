@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BoundService</string>
+    <string name="enter_number">Введите число</string>
+    <string name="to_square">Возвести в квадрат</string>
+</resources>
